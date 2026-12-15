@@ -1,0 +1,329 @@
+{
+  "status": 200,
+  "data": {
+    "hash": "b64534e99b02baf4",
+    "date": "2026-12-15T00:00:00Z",
+    "vbuckIcon": "https://fortnite-api.com/images/vbuck.png",
+    "entries": [
+      {
+        "regularPrice": 800,
+        "finalPrice": 800,
+        "devName": "[VIRTUAL]1 x Toothpick for 800 MtxCurrency",
+        "offerId": "v2:/6a264e30e67e26d001b2434762134c649befeeac80fcfab7ab2973c5c1e3bf37",
+        "inDate": "2026-12-15T00:00:00Z",
+        "outDate": "2026-12-17T23:59:59.999Z",
+        "giftable": true,
+        "refundable": false,
+        "sortPriority": -2,
+        "layoutId": "WS/WW/Antman/Loki.96",
+        "layout": {
+          "id": "WS/WW/Antman/Loki",
+          "name": "Marvel",
+          "index": 7,
+          "rank": 194,
+          "showIneligibleOffers": "always",
+          "useWidePreview": false,
+          "displayType": "tileGrid"
+        },
+        "colors": {
+          "color1": "616e6fff",
+          "color2": "000000ff",
+          "color3": "494f5aff",
+          "textBackgroundColor": "3a4044ff"
+        },
+        "tileBackgroundMaterial": "ShopTile_GrungeFrame",
+        "tileSize": "Size_1_x_1",
+        "displayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_Pickaxe_ID_558_SmallFryMale_YBD34",
+        "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/DAv2_Pickaxe_ID_558_SmallFryMale_YBD34",
+        "newDisplayAsset": {
+          "id": "DAv2_Pickaxe_ID_558_SmallFryMale_YBD34",
+          "materialInstances": [],
+          "renderImages": [
+            {
+              "productTag": "Product.BR",
+              "fileName": "cosmo__54c206ebc225eaea_96ed0a7b2307b5d7.png",
+              "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/54c206ebc225eaea/renderimage_0.png"
+            }
+          ]
+        },
+        "brItems": [
+          {
+            "id": "Pickaxe_ID_558_SmallFryMale_YBD34",
+            "name": "Зубочистка",
+            "description": "С убойным запахом оливок.",
+            "type": {
+              "value": "pickaxe",
+              "displayValue": "Кирка",
+              "backendValue": "AthenaPickaxe"
+            },
+            "rarity": {
+              "value": "marvel",
+              "displayValue": "СЕРИЯ MARVEL",
+              "backendValue": "EFortRarity::Epic"
+            },
+            "series": {
+              "value": "СЕРИЯ MARVEL",
+              "colors": [
+                "ed1c24ff",
+                "d60203ff",
+                "b30102ff",
+                "610709ff",
+                "280102ff"
+              ],
+              "backendValue": "MarvelSeries"
+            },
+            "set": {
+              "value": "Человек-муравей",
+              "text": "Входит в набор «Человек-муравей».",
+              "backendValue": "TolerantFortune"
+            },
+            "introduction": {
+              "chapter": "2",
+              "season": "5",
+              "text": "Первое появление: Глава 2, Сезон 5.",
+              "backendValue": 15
+            },
+            "images": {
+              "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_558_smallfrymale_ybd34/smallicon.png",
+              "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_558_smallfrymale_ybd34/icon.png",
+              "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_558_smallfrymale_ybd34/featured.png"
+            },
+            "showcaseVideo": "aKMZomwaV-E",
+            "added": "2021-03-07T00:00:00Z"
+          }
+        ]
+      },
+      {
+        "regularPrice": 500,
+        "finalPrice": 500,
+        "devName": "[VIRTUAL]1 x The Golden Spatula for 500 MtxCurrency",
+        "offerId": "v2:/e79885c58d56344589ba7bcf6acb436ea51e58e44839b856792d601a9719cae7",
+        "inDate": "2026-12-15T00:00:00Z",
+        "outDate": "2026-12-19T23:59:59.999Z",
+        "giftable": true,
+        "refundable": false,
+        "sortPriority": -3,
+        "layoutId": "SummerIceSpiceSpongebob.97",
+        "layout": {
+          "id": "SummerIceSpiceSpongebob",
+          "name": "Губка Боб Квадратные Штаны",
+          "index": 24,
+          "rank": 193,
+          "showIneligibleOffers": "always",
+          "useWidePreview": false,
+          "displayType": "tileGrid"
+        },
+        "colors": {
+          "color1": "2bcdf7ff",
+          "color2": "9200ffff",
+          "color3": "003c51ff",
+          "textBackgroundColor": "003c51ff"
+        },
+        "tileBackgroundMaterial": "ShopTile_BikiniBottom",
+        "tileSize": "Size_1_x_1",
+        "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S39/DAv2_Pickaxe_CountyFrog",
+        "newDisplayAsset": {
+          "id": "DAv2_Pickaxe_CountyFrog",
+          "cosmeticId": "Pickaxe_CountyFrog",
+          "materialInstances": [],
+          "renderImages": [
+            {
+              "productTag": "Product.BR",
+              "fileName": "cosmo__6d526624567bcdf7_7354ceacb024f8e3.png",
+              "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/6d526624567bcdf7/renderimage_0.png"
+            }
+          ]
+        },
+        "brItems": [
+          {
+            "id": "Pickaxe_CountyFrog",
+            "name": "Золотая лопатка",
+            "description": "Тот, кто достанет её из гущи жира...",
+            "type": {
+              "value": "pickaxe",
+              "displayValue": "Кирка",
+              "backendValue": "AthenaPickaxe"
+            },
+            "rarity": {
+              "value": "rare",
+              "displayValue": "Редкий",
+              "backendValue": "EFortRarity::Rare"
+            },
+            "set": {
+              "value": "Губка Боб Квадратные Штаны",
+              "text": "Входит в набор «Губка Боб Квадратные Штаны».",
+              "backendValue": "FastTruck"
+            },
+            "introduction": {
+              "chapter": "7",
+              "season": "1",
+              "text": "Первое появление: Глава 7, Сезон 1.",
+              "backendValue": 39
+            },
+            "images": {
+              "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_countyfrog/smallicon.png",
+              "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_countyfrog/icon.png",
+              "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_countyfrog/featured.png"
+            },
+            "added": "2025-12-20T00:00:00Z"
+          }
+        ]
+      },
+      {
+        "regularPrice": 1600,
+        "finalPrice": 1600,
+        "devName": "[VIRTUAL]1 x Raphael, 1 x Raph's Sai Holster, 1 x Raph's Sai for -1 MtxCurrency",
+        "offerId": "v2:/85bf70da14bc6c8e1612def2f6f5614b03765d32fc295462c23ce37edddab5c1",
+        "inDate": "2026-12-12T00:00:00Z",
+        "outDate": "2026-12-16T23:59:59.999Z",
+        "giftable": true,
+        "refundable": false,
+        "sortPriority": -7,
+        "layoutId": "TMNTALL.98",
+        "layout": {
+          "id": "TMNTALL",
+          "name": "Черепашки-ниндзя",
+          "index": 9,
+          "rank": 181,
+          "showIneligibleOffers": "always",
+          "useWidePreview": false,
+          "displayType": "tileGrid"
+        },
+        "colors": {
+          "color1": "ad7acaff",
+          "color3": "502969ff",
+          "textBackgroundColor": "502969ff"
+        },
+        "tileSize": "Size_1_x_1",
+        "displayAssetPath": "/Game/Catalog/DisplayAssets/DA_Featured_Character_PowerfulDozen",
+        "newDisplayAssetPath": "/OfferCatalog/NewDisplayAssets/S28/DAv2_Character_PowerfulDozen",
+        "newDisplayAsset": {
+          "id": "DAv2_Character_PowerfulDozen",
+          "cosmeticId": "Character_PowerfulDozen",
+          "materialInstances": [],
+          "renderImages": [
+            {
+              "productTag": "Product.BR",
+              "fileName": "cosmo__aaba17cbcf032476_763bed3449ab35ed.png",
+              "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/aaba17cbcf032476/renderimage_0.png"
+            },
+            {
+              "productTag": "Product.Juno",
+              "fileName": "cosmo__aaba17cbcf032476_fdd0d1ddc31c554d.png",
+              "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/aaba17cbcf032476/renderimage_1.png"
+            }
+          ]
+        },
+        "brItems": [
+          {
+            "id": "Character_PowerfulDozen",
+            "name": "Рафаэль",
+            "description": "Всегда готов к бою и мастерски обращается с кинжалами сай.",
+            "type": {
+              "value": "outfit",
+              "displayValue": "Экипировка",
+              "backendValue": "AthenaCharacter"
+            },
+            "rarity": {
+              "value": "epic",
+              "displayValue": "Эпический",
+              "backendValue": "EFortRarity::Epic"
+            },
+            "set": {
+              "value": "Черепашки-ниндзя",
+              "text": "Входит в набор «Черепашки-ниндзя».",
+              "backendValue": "TumbleCourt"
+            },
+            "introduction": {
+              "chapter": "5",
+              "season": "1",
+              "text": "Первое появление: Глава 5, Сезон 1.",
+              "backendValue": 28
+            },
+            "images": {
+              "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_powerfuldozen/smallicon.png",
+              "icon": "https://fortnite-api.com/images/cosmetics/br/character_powerfuldozen/icon.png",
+              "featured": "https://fortnite-api.com/images/cosmetics/br/character_powerfuldozen/featured.png",
+              "lego": {
+                "small": "https://fortnite-api.com/images/cosmetics/lego/character_powerfuldozen/small.png",
+                "large": "https://fortnite-api.com/images/cosmetics/lego/character_powerfuldozen/large.png",
+                "wide": "https://fortnite-api.com/images/cosmetics/lego/character_powerfuldozen/wide.png"
+              }
+            },
+            "metaTags": [
+              "Cosmetics.MetaTags.Rejoice",
+              "Cosmetics.MetaTags.Special.BodySwap.Medium"
+            ],
+            "showcaseVideo": "A24jNkbYUAM",
+            "added": "2023-12-07T17:39:21Z"
+          },
+          {
+            "id": "Backpack_PowerfulDozen",
+            "name": "Ножны для сай Рафа",
+            "description": "Здесь хранятся ещё и сюрикены.",
+            "type": {
+              "value": "backpack",
+              "displayValue": "Украшение на спину",
+              "backendValue": "AthenaBackpack"
+            },
+            "rarity": {
+              "value": "epic",
+              "displayValue": "Эпический",
+              "backendValue": "EFortRarity::Epic"
+            },
+            "set": {
+              "value": "Черепашки-ниндзя",
+              "text": "Входит в набор «Черепашки-ниндзя».",
+              "backendValue": "TumbleCourt"
+            },
+            "introduction": {
+              "chapter": "5",
+              "season": "1",
+              "text": "Первое появление: Глава 5, Сезон 1.",
+              "backendValue": 28
+            },
+            "images": {
+              "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_powerfuldozen/smallicon.png",
+              "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_powerfuldozen/icon.png",
+              "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_powerfuldozen/featured.png"
+            },
+            "added": "2023-12-07T17:39:21Z"
+          },
+          {
+            "id": "Pickaxe_PowerfulDozen",
+            "name": "Саи Рафа",
+            "description": "Подарок от Сплинтера, оружие, которое выбрал Раф.",
+            "type": {
+              "value": "pickaxe",
+              "displayValue": "Кирка",
+              "backendValue": "AthenaPickaxe"
+            },
+            "rarity": {
+              "value": "epic",
+              "displayValue": "Эпический",
+              "backendValue": "EFortRarity::Epic"
+            },
+            "set": {
+              "value": "Черепашки-ниндзя",
+              "text": "Входит в набор «Черепашки-ниндзя».",
+              "backendValue": "TumbleCourt"
+            },
+            "introduction": {
+              "chapter": "5",
+              "season": "1",
+              "text": "Первое появление: Глава 5, Сезон 1.",
+              "backendValue": 28
+            },
+            "images": {
+              "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_powerfuldozen/smallicon.png",
+              "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_powerfuldozen/icon.png",
+              "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_powerfuldozen/featured.png"
+            },
+            "metaTags": ["Cosmetics.MetaTags.PowerfulDozen"],
+            "added": "2023-12-07T17:39:21Z"
+          }
+        ]
+      }
+    ]
+  }
+}
