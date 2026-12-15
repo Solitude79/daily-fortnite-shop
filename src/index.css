@@ -1,1 +1,55 @@
 @import "tailwindcss";
+
+/*
+ * Дизайн-токены.
+ * `inline` заставляет сгенерированные утилиты ссылаться на переменные ниже
+ * (var(--background) и т.д.), а не запекать светлые значения, поэтому палитру
+ * можно подменять под цветовую схему.
+ */
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+}
+
+/* Светлая палитра (по умолчанию). */
+:root {
+  --background: #f7f8fb;
+  --surface: #ffffff;
+  --foreground: #12151f;
+  --muted-foreground: #5b647a;
+  --border: #dfe3ec;
+  --accent: #6d4aff;
+  --accent-foreground: #ffffff;
+}
+
+/* Тёмная палитра — применяется, когда ОС предпочитает тёмный режим. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0b0f1a;
+    --surface: #141a2a;
+    --foreground: #e6e9f0;
+    --muted-foreground: #9aa3b5;
+    --border: #232a3d;
+    --accent: #7c5cff;
+    --accent-foreground: #ffffff;
+  }
+}
+
+@layer base {
+  html {
+    /* Нативные контролы и скроллбары следуют активной палитре. */
+    color-scheme: light dark;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--background);
+    color: var(--foreground);
+    -webkit-font-smoothing: antialiased;
+  }
+}

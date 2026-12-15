@@ -6,7 +6,7 @@
     "includes": ["**", "!**/public"]
   },
   "tailwind": {
-    "stylesheet": "./src/App.css"
+    "stylesheet": "./src/index.css"
   },
   "formatter": {
     "enabled": true,

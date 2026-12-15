@@ -1,8 +1,8 @@
 function MainShop() {
   return (
-    <>
-      <div className="text-base">MainShop</div>
-    </>
+    <div className="min-h-screen bg-background p-6 text-base text-foreground">
+      MainShop
+    </div>
   );
 }
 
